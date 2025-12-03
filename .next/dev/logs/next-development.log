@@ -1,0 +1,24 @@
+[00:36:59.840] Browser ERROR   ./components/mvp/dashboard-layout.tsx:6:1
+Module not found: Can't resolve '@/components/language-switcher'
+  4 | import { Sidebar } from "@/components/mvp/sidebar"
+  5 | import { ThemeToggle } from "@/components/theme-toggle"
+> 6 | import { LanguageSwitcher } from "@/components/language-switcher"
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import { ToastProvider } from "@/components/mvp/toast"
+  8 | import { useKeyboardShortcuts } from "@/components/mvp/keyboard-shortcuts"
+  9 |
+
+Import map: aliased to relative './components/language-switcher' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./components/mvp/dashboard-layout.tsx [Client Component Browser]
+    ./app/mvp/layout.tsx [Client Component Browser]
+    ./app/mvp/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/mvp/dashboard-layout.tsx [Client Component SSR]
+    ./app/mvp/layout.tsx [Client Component SSR]
+    ./app/mvp/layout.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
