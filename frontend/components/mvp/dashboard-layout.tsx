@@ -3,7 +3,6 @@
 import { ReactNode } from "react"
 import { Sidebar } from "@/components/mvp/sidebar"
 import { ThemeToggle } from "@/components/theme-toggle"
-import { LanguageSwitcher } from "@/components/language-switcher"
 import { ToastProvider } from "@/components/mvp/toast"
 import { useKeyboardShortcuts } from "@/components/mvp/keyboard-shortcuts"
 
@@ -30,7 +29,6 @@ function DashboardContent({ children }: DashboardLayoutProps) {
         <header className="h-16 border-b border-border bg-background/95 backdrop-blur-sm flex items-center justify-between px-6 lg:px-8">
           <div className="flex-1" />
           <div className="flex items-center gap-2">
-            <LanguageSwitcher />
             <ThemeToggle />
           </div>
         </header>
