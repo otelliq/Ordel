@@ -1,24 +1,28 @@
 # Ordel
 
-WhatsApp Order Automation System
+> WhatsApp order automation dashboard (frontend MVP) — manage orders, products, customers, and basic settings from a modern Next.js admin UI.
 
-## Project Structure
+## What this repo contains
 
-```
-.
-├── frontend/          # Next.js frontend application
-│   ├── app/          # App router pages
-│   ├── components/   # React components
-│   ├── lib/          # Utility functions
-│   └── public/       # Static assets
-└── README.md
-```
+This repository currently focuses on the **frontend MVP** (mock data / UI-first), located under `frontend/`.
 
-## Frontend
+The dashboard includes pages for:
 
-The frontend is built with Next.js 16, React 19, and TypeScript.
+- **Dashboard analytics** (revenue / orders / segments)
+- **Orders** list + details + status updates
+- **Customers** management + segmentation
+- **Settings** (placeholders for WhatsApp providers, team, notifications, etc.)
+- Auth/onboarding pages (MVP flows)
 
-### Getting Started
+> Backend + real WhatsApp ingestion can be connected later. The MVP is designed to be “API-ready”.
+
+## Quick start
+
+### Prerequisites
+- Node.js (20+ recommended)
+- pnpm (recommended) or npm
+
+### Run locally
 
 ```bash
 cd frontend
@@ -26,25 +30,41 @@ pnpm install
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the dashboard.
+Open:
+- http://localhost:3000
 
-### Features
+## Docs
 
-- 📊 **Dashboard**: Real-time analytics with charts for revenue, orders, and customer segments
-- 📦 **Product Management**: Product catalog with detailed views and stock tracking
-- 🛒 **Order Management**: Order processing from WhatsApp messages
-- 👥 **Customer Management**: Customer database with segmentation
-- 📱 **Mobile Responsive**: Fully responsive design for all screen sizes
-- 📤 **Export**: CSV export functionality for orders and products
-- 🎨 **Dark Mode**: Built-in theme support
+- Setup notes: `SETUP.md`
+- Frontend detailed docs:
+  - `frontend/README.md`
+  - `frontend/MVP_README.md`
+  - `frontend/MVP_ENHANCEMENTS.md`
+  - `frontend/VERCEL_POSTGRES_SETUP.md`
 
-### Tech Stack
+## Tech stack (frontend)
 
-- **Framework**: Next.js 16 (App Router)
-- **UI**: React 19, Tailwind CSS, shadcn/ui
-- **Charts**: Recharts
-- **Animation**: Framer Motion
-- **TypeScript**: Full type safety
+- Next.js (see exact version in `frontend/package.json`)
+- React
+- TypeScript
+- Tailwind CSS + shadcn/ui
+- Recharts (charts)
+- Framer Motion (animations)
+
+## Repository structure
+
+```text
+.
+├── README.md
+├── SETUP.md
+└── frontend/
+    ├── app/
+    ├── components/
+    ├── lib/
+    ├── public/
+    ├── package.json
+    └── ...
+```
 
 ## License
 
